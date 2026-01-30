@@ -43,7 +43,7 @@ class MPdfController extends Controller
                 ],
             ],
 
-            'default_font' => 'solaimanlipi',
+            'default_font' => 'dejavusans', //dejavusans solaimanlipi
             'autoScriptToLang' => true,
             'autoLangToFont' => true,
         ]);

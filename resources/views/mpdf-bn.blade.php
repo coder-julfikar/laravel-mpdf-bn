@@ -7,12 +7,17 @@
     <title>mPDF with Bangla</title>
 
     <style>
-        * {
-            font-family: 'solaimanlipi', sans-serif;
+        body {
+            /* Use DejaVu for everything by default */
+            font-family: 'DejaVu Sans', sans-serif;
+            font-size: 12px;
+            color: #333;
         }
 
-        body {
-            font-size: 14pt;
+        .bn-text {
+            /* font-family: 'solaimanlipi', sans-serif; */
+            font-family: 'solaimanlipi';
+            font-size: 20px;
         }
     </style>
 </head>
@@ -20,7 +25,7 @@
 <body>
     <h1>{{$applicant}}</h1>
     <h2>{{$degree}}</h2>
-    <h3>আমার সোনার বাংলা/সিরাজগঞ্জ/(যুক্তবর্ণ পরীক্ষা: ক্ষ, জ্ঞ, ত্ত)</h3>
+    <h3 class="bn-text">আমার সোনার বাংলা/সিরাজগঞ্জ/(যুক্তবর্ণ পরীক্ষা: ক্ষ, জ্ঞ, ত্ত)</h3>
 </body>
 
 </html>
