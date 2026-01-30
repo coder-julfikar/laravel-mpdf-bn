@@ -46,6 +46,7 @@ class MPdfController extends Controller
             'default_font' => 'dejavusans', //dejavusans solaimanlipi
             'autoScriptToLang' => true,
             'autoLangToFont' => true,
+            'tempDir'          => storage_path('mpdf'),
         ]);
 
         /*
@@ -72,5 +73,6 @@ class MPdfController extends Controller
 
         return response($mpdf->Output('application.pdf', 'S'))
             ->header('Content-Type', 'application/pdf');
+        // return $mpdf->Output($filename, 'D');
     }
 }
